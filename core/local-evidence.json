@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "suite": "9ea08ef10bd67b25255f8ebba68d3688c005decc5cf1f075d506fb5cf8f8fafd",
+  "outputLimit": 1024,
+  "models": {
+    "ollama::llama3.2:1b": {
+      "bytes": 1321098329,
+      "brief": {
+        "count": 8,
+        "correct": 4,
+        "failed": 0
+      },
+      "reasoning": {
+        "count": 13,
+        "correct": 1,
+        "failed": 0
+      }
+    },
+    "ollama::qwen3-vl:4b-instruct": {
+      "bytes": 3337225651,
+      "brief": {
+        "count": 8,
+        "correct": 8,
+        "failed": 0
+      },
+      "reasoning": {
+        "count": 13,
+        "correct": 2,
+        "failed": 0
+      }
+    },
+    "ollama::llama3.2:3b": {
+      "bytes": 2019393189,
+      "brief": {
+        "count": 8,
+        "correct": 5,
+        "failed": 0
+      },
+      "reasoning": {
+        "count": 13,
+        "correct": 1,
+        "failed": 0
+      }
+    },
+    "lmstudio::prism-ml/bonsai-27b": {
+      "bytes": 4734614604,
+      "brief": {
+        "count": 8,
+        "correct": 8,
+        "failed": 0
+      },
+      "reasoning": {
+        "count": 13,
+        "correct": 7,
+        "failed": 6
+      }
+    }
+  }
+}

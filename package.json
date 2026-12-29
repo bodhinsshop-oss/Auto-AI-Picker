@@ -1,0 +1,98 @@
+{
+  "name": "bodhin-auto-ai-picker",
+  "productName": "Auto AI Picker",
+  "version": "0.4.0-beta.1",
+  "description": "Choose a model on your device or route requests from a connected app. Windows beta.",
+  "author": "Bodhin",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.mjs",
+  "scripts": {
+    "build": "vite build",
+    "start": "npm run build && electron .",
+    "test": "node --test tests/*.test.mjs",
+    "icons": "node scripts/icon.mjs",
+    "pack": "npm run icons && npm run build && electron-builder --dir",
+    "dist:win": "npm run icons && npm run build && electron-builder --win nsis --x64 --publish never",
+    "test:ui": "npm run build && node scripts/smoke.mjs"
+  },
+  "build": {
+    "appId": "org.bodhin.aipicker",
+    "directories": {
+      "output": "release",
+      "buildResources": "assets"
+    },
+    "files": [
+      "dist/**/*",
+      "desktop/**/*",
+      "assets/icon.png",
+      "assets/icon.ico",
+      "assets/NOTICE*",
+      "package.json",
+      "LICENSE",
+      "core/**/*"
+    ],
+    "asar": true,
+    "npmRebuild": false,
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": false,
+      "artifactName": "Auto-AI-Picker-Setup.exe"
+    },
+    "extraResources": [
+      {
+        "from": "LICENSE",
+        "to": "LICENSE.txt"
+      },
+      {
+        "from": "dist/THIRD-PARTY.md",
+        "to": "THIRD-PARTY.md"
+      },
+      {
+        "from": "assets",
+        "to": "notices",
+        "filter": [
+          "NOTICE*"
+        ]
+      },
+      {
+        "from": "core/encoder",
+        "to": "notices/encoder",
+        "filter": [
+          "LICENSE.txt",
+          "NOTICE.md"
+        ]
+      }
+    ]
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "6.0.1",
+    "@fontsource-variable/newsreader": "6.0.2",
+    "@vitejs/plugin-react": "6.4.0",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "lucide-react": "1.96.0",
+    "playwright": "1.66.1",
+    "prettier": "^3.10.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6",
+    "vite": "8.4.6"
+  },
+  "overrides": {
+    "tar@^7.0.0": "8.2.3",
+    "minimatch@>=7 <11.0.8": "11.0.30",
+    "semver@>=7 <7.8.6": "7.8.6"
+  },
+  "homepage": "https://ai.bodhin.org/picker/",
+  "repository": "github:bodhinsshop-oss/Auto-AI-Picker"
+}

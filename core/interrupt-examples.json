@@ -1,0 +1,882 @@
+[
+  {
+    "text": "how far along are you?",
+    "intent": "side"
+  },
+  {
+    "text": "what does that spinner mean",
+    "intent": "side"
+  },
+  {
+    "text": "also whats a good indoor plant for shade",
+    "intent": "side"
+  },
+  {
+    "text": "is the app still open?",
+    "intent": "side"
+  },
+  {
+    "text": "how many pages is it so far",
+    "intent": "side"
+  },
+  {
+    "text": "can i see the current status",
+    "intent": "side"
+  },
+  {
+    "text": "what day is new years this year",
+    "intent": "side"
+  },
+  {
+    "text": "btw what's a png",
+    "intent": "side"
+  },
+  {
+    "text": "can i close my laptop lid while this runs",
+    "intent": "side"
+  },
+  {
+    "text": "are you still on the first part",
+    "intent": "side"
+  },
+  {
+    "text": "do you have an estimate yet?",
+    "intent": "side"
+  },
+  {
+    "text": "whats that word you used mean",
+    "intent": "side"
+  },
+  {
+    "text": "quick q how do i type the degree symbol",
+    "intent": "side"
+  },
+  {
+    "text": "did the upload go through",
+    "intent": "side"
+  },
+  {
+    "text": "what's the difference between a folder and a shortcut",
+    "intent": "side"
+  },
+  {
+    "text": "is this taking longer than usual",
+    "intent": "side"
+  },
+  {
+    "text": "can i mute the sound on my end?",
+    "intent": "side"
+  },
+  {
+    "text": "which app are you working in",
+    "intent": "side"
+  },
+  {
+    "text": "is the preview supposed to be blank right now",
+    "intent": "side"
+  },
+  {
+    "text": "how many did you get through",
+    "intent": "side"
+  },
+  {
+    "text": "how do you say hello in swedish",
+    "intent": "side"
+  },
+  {
+    "text": "does cancel mean it erases my old stuff? just asking",
+    "intent": "side"
+  },
+  {
+    "text": "what's 18 times 7",
+    "intent": "side"
+  },
+  {
+    "text": "can you work if i switch tabs",
+    "intent": "side"
+  },
+  {
+    "text": "btw is tomorrow a weekend",
+    "intent": "side"
+  },
+  {
+    "text": "whats a good name for a gray cat",
+    "intent": "side"
+  },
+  {
+    "text": "is that error from this run?",
+    "intent": "side"
+  },
+  {
+    "text": "is it actually moving or just spinning",
+    "intent": "side"
+  },
+  {
+    "text": "what have you finished already",
+    "intent": "side"
+  },
+  {
+    "text": "can i check the other window while it goes",
+    "intent": "side"
+  },
+  {
+    "text": "if i press pause what happens",
+    "intent": "side"
+  },
+  {
+    "text": "whats the keyboard shortcut for paste",
+    "intent": "side"
+  },
+  {
+    "text": "random but how long is a soccer half",
+    "intent": "side"
+  },
+  {
+    "text": "are you waiting on anything from me",
+    "intent": "side"
+  },
+  {
+    "text": "what does est stand for here",
+    "intent": "side"
+  },
+  {
+    "text": "how much is left roughly",
+    "intent": "side"
+  },
+  {
+    "text": "is there a log i can look at",
+    "intent": "side"
+  },
+  {
+    "text": "do you think it'll be done before lunch",
+    "intent": "side"
+  },
+  {
+    "text": "btw do snails sleep",
+    "intent": "side"
+  },
+  {
+    "text": "is 12 pm noon",
+    "intent": "side"
+  },
+  {
+    "text": "for later, can this handle bigger files too?",
+    "intent": "side"
+  },
+  {
+    "text": "can i ask you something else while it runs",
+    "intent": "side"
+  },
+  {
+    "text": "any update since I stepped away",
+    "intent": "side"
+  },
+  {
+    "text": "does the laptop need to stay plugged in for this",
+    "intent": "side"
+  },
+  {
+    "text": "use the second file instead",
+    "intent": "steer"
+  },
+  {
+    "text": "actually make it for monday",
+    "intent": "steer"
+  },
+  {
+    "text": "keep going but skip the intro",
+    "intent": "steer"
+  },
+  {
+    "text": "i meant ada not ava",
+    "intent": "steer"
+  },
+  {
+    "text": "got the size wrong, make it 9 inches",
+    "intent": "steer"
+  },
+  {
+    "text": "use uk spelling throughout",
+    "intent": "steer"
+  },
+  {
+    "text": "add the price under each photo",
+    "intent": "steer"
+  },
+  {
+    "text": "make the title smaller pls",
+    "intent": "steer"
+  },
+  {
+    "text": "swap the last two sections",
+    "intent": "steer"
+  },
+  {
+    "text": "leave the old image in there",
+    "intent": "steer"
+  },
+  {
+    "text": "don't stop after page one, do all four",
+    "intent": "steer"
+  },
+  {
+    "text": "pause button should be green",
+    "intent": "steer"
+  },
+  {
+    "text": "put these in date order",
+    "intent": "steer"
+  },
+  {
+    "text": "take my name off the cover",
+    "intent": "steer"
+  },
+  {
+    "text": "make it sound more like a text",
+    "intent": "steer"
+  },
+  {
+    "text": "also do a version with no background",
+    "intent": "steer"
+  },
+  {
+    "text": "update the count to 17",
+    "intent": "steer"
+  },
+  {
+    "text": "can you include the notes i just added?",
+    "intent": "steer"
+  },
+  {
+    "text": "no cropped photos please",
+    "intent": "steer"
+  },
+  {
+    "text": "the link goes in the footer",
+    "intent": "steer"
+  },
+  {
+    "text": "actually only use the rows from june",
+    "intent": "steer"
+  },
+  {
+    "text": "put the short one first",
+    "intent": "steer"
+  },
+  {
+    "text": "show me the draft before you export it",
+    "intent": "steer"
+  },
+  {
+    "text": "i need this in landscape",
+    "intent": "steer"
+  },
+  {
+    "text": "remove the cancel button from the mockup",
+    "intent": "steer"
+  },
+  {
+    "text": "that line should say paid in full",
+    "intent": "steer"
+  },
+  {
+    "text": "keep the headings but rewrite the paragraphs",
+    "intent": "steer"
+  },
+  {
+    "text": "change the output to csv",
+    "intent": "steer"
+  },
+  {
+    "text": "yo use the screenshot i sent this morning",
+    "intent": "steer"
+  },
+  {
+    "text": "take out anything about shipping",
+    "intent": "steer"
+  },
+  {
+    "text": "go with blue for the whole thing",
+    "intent": "steer"
+  },
+  {
+    "text": "you can leave the last field blank",
+    "intent": "steer"
+  },
+  {
+    "text": "don't wait for the other upload, use this one",
+    "intent": "steer"
+  },
+  {
+    "text": "can you round those totals to whole dollars?",
+    "intent": "steer"
+  },
+  {
+    "text": "cut it down to like 30 seconds",
+    "intent": "steer"
+  },
+  {
+    "text": "call the file weekend menu",
+    "intent": "steer"
+  },
+  {
+    "text": "fix the typo in the third word",
+    "intent": "steer"
+  },
+  {
+    "text": "bring back the version with the stripes",
+    "intent": "steer"
+  },
+  {
+    "text": "cap it at ten slides",
+    "intent": "steer"
+  },
+  {
+    "text": "the last step should be optional",
+    "intent": "steer"
+  },
+  {
+    "text": "actually work on the summary first",
+    "intent": "steer"
+  },
+  {
+    "text": "add a space between those numbers",
+    "intent": "steer"
+  },
+  {
+    "text": "set the stop icon to a square",
+    "intent": "steer"
+  },
+  {
+    "text": "for the export, include just the selected items",
+    "intent": "steer"
+  },
+  {
+    "text": "stop everything",
+    "intent": "stop"
+  },
+  {
+    "text": "cancel that",
+    "intent": "stop"
+  },
+  {
+    "text": "nvm forget the whole thing",
+    "intent": "stop"
+  },
+  {
+    "text": "i don't need this anymore",
+    "intent": "stop"
+  },
+  {
+    "text": "kill the current run",
+    "intent": "stop"
+  },
+  {
+    "text": "drop it, i'm doing it myself",
+    "intent": "stop"
+  },
+  {
+    "text": "abort this job",
+    "intent": "stop"
+  },
+  {
+    "text": "leave it unfinished",
+    "intent": "stop"
+  },
+  {
+    "text": "that's enough, end it here",
+    "intent": "stop"
+  },
+  {
+    "text": "nope we're done with this",
+    "intent": "stop"
+  },
+  {
+    "text": "can you cancel what you're working on",
+    "intent": "stop"
+  },
+  {
+    "text": "stop now please",
+    "intent": "stop"
+  },
+  {
+    "text": "scrap the entire idea",
+    "intent": "stop"
+  },
+  {
+    "text": "just quit out of this one",
+    "intent": "stop"
+  },
+  {
+    "text": "don't finish that, i figured it out",
+    "intent": "stop"
+  },
+  {
+    "text": "i changed my mind, don't do it",
+    "intent": "stop"
+  },
+  {
+    "text": "end whatever's running",
+    "intent": "stop"
+  },
+  {
+    "text": "we can ditch this task",
+    "intent": "stop"
+  },
+  {
+    "text": "nah cancel the request",
+    "intent": "stop"
+  },
+  {
+    "text": "there's no point continuing, stop",
+    "intent": "stop"
+  },
+  {
+    "text": "call it off",
+    "intent": "stop"
+  },
+  {
+    "text": "i sent that by accident, cancel it",
+    "intent": "stop"
+  },
+  {
+    "text": "welp turns out this isn't needed, stop there",
+    "intent": "stop"
+  },
+  {
+    "text": "hard stop on the current job",
+    "intent": "stop"
+  },
+  {
+    "text": "shut this down completely",
+    "intent": "stop"
+  },
+  {
+    "text": "walk away from this one, it's canceled",
+    "intent": "stop"
+  },
+  {
+    "text": "ok pls forget i asked",
+    "intent": "stop"
+  },
+  {
+    "text": "stop where you are and end the job",
+    "intent": "stop"
+  },
+  {
+    "text": "i've got what i need, you can quit",
+    "intent": "stop"
+  },
+  {
+    "text": "cancel this job for good",
+    "intent": "stop"
+  },
+  {
+    "text": "don't go any further, i'm calling it",
+    "intent": "stop"
+  },
+  {
+    "text": "i'm dropping this project, stop working",
+    "intent": "stop"
+  },
+  {
+    "text": "stop this one, wrong chat",
+    "intent": "stop"
+  },
+  {
+    "text": "end the run and close it out",
+    "intent": "stop"
+  },
+  {
+    "text": "can we just abandon it",
+    "intent": "stop"
+  },
+  {
+    "text": "that's been taken care of, end this task",
+    "intent": "stop"
+  },
+  {
+    "text": "cancel pls!!",
+    "intent": "stop"
+  },
+  {
+    "text": "someone else finished it, you can stop",
+    "intent": "stop"
+  },
+  {
+    "text": "i want out of this, cancel the whole job",
+    "intent": "stop"
+  },
+  {
+    "text": "stop here. no more work on it",
+    "intent": "stop"
+  },
+  {
+    "text": "actually drop this request entirely",
+    "intent": "stop"
+  },
+  {
+    "text": "discontinue the current task",
+    "intent": "stop"
+  },
+  {
+    "text": "im good now, end the job",
+    "intent": "stop"
+  },
+  {
+    "text": "hold on a sec",
+    "intent": "pause"
+  },
+  {
+    "text": "wait till i send the new file",
+    "intent": "pause"
+  },
+  {
+    "text": "pause after the next page",
+    "intent": "pause"
+  },
+  {
+    "text": "brb, leave it here for now",
+    "intent": "pause"
+  },
+  {
+    "text": "can you hang tight while i check",
+    "intent": "pause"
+  },
+  {
+    "text": "don't do the next step yet",
+    "intent": "pause"
+  },
+  {
+    "text": "take a break till im back",
+    "intent": "pause"
+  },
+  {
+    "text": "hold it there, i'll tell you when to resume",
+    "intent": "pause"
+  },
+  {
+    "text": "pause this for the next ten minutes",
+    "intent": "pause"
+  },
+  {
+    "text": "finish the upload and then wait for me",
+    "intent": "pause"
+  },
+  {
+    "text": "can we put this on hold until tomorrow",
+    "intent": "pause"
+  },
+  {
+    "text": "sec i gotta find something first",
+    "intent": "pause"
+  },
+  {
+    "text": "hold off til i say go",
+    "intent": "pause"
+  },
+  {
+    "text": "wait up, still typing",
+    "intent": "pause"
+  },
+  {
+    "text": "give me a minute before you continue",
+    "intent": "pause"
+  },
+  {
+    "text": "put it on ice for now",
+    "intent": "pause"
+  },
+  {
+    "text": "keep it open but pause the work",
+    "intent": "pause"
+  },
+  {
+    "text": "can you park this for a bit?",
+    "intent": "pause"
+  },
+  {
+    "text": "freeze right there, i'll be back",
+    "intent": "pause"
+  },
+  {
+    "text": "i have to take a call, pause pls",
+    "intent": "pause"
+  },
+  {
+    "text": "wait until i approve the draft",
+    "intent": "pause"
+  },
+  {
+    "text": "slow down, actually just hold it for a sec",
+    "intent": "pause"
+  },
+  {
+    "text": "pls wait on me, almost done",
+    "intent": "pause"
+  },
+  {
+    "text": "we'll pick this back up later",
+    "intent": "pause"
+  },
+  {
+    "text": "do the current one then take a break",
+    "intent": "pause"
+  },
+  {
+    "text": "suspend the run until the laptop's plugged in",
+    "intent": "pause"
+  },
+  {
+    "text": "sit tight til i check one thing",
+    "intent": "pause"
+  },
+  {
+    "text": "pause right before you submit",
+    "intent": "pause"
+  },
+  {
+    "text": "wait for the rest of my message",
+    "intent": "pause"
+  },
+  {
+    "text": "temporarily put the job on hold",
+    "intent": "pause"
+  },
+  {
+    "text": "mind waiting until i get home?",
+    "intent": "pause"
+  },
+  {
+    "text": "one min, don't keep going yet",
+    "intent": "pause"
+  },
+  {
+    "text": "hold off while the other person looks",
+    "intent": "pause"
+  },
+  {
+    "text": "give me a chance to catch up before you move on",
+    "intent": "pause"
+  },
+  {
+    "text": "leave it at this step until my next msg",
+    "intent": "pause"
+  },
+  {
+    "text": "gimme 5 then we can start again",
+    "intent": "pause"
+  },
+  {
+    "text": "lets resume after lunch",
+    "intent": "pause"
+  },
+  {
+    "text": "stay on this page for a moment",
+    "intent": "pause"
+  },
+  {
+    "text": "wait for my ok before the rest",
+    "intent": "pause"
+  },
+  {
+    "text": "pause for now, i might have another pic",
+    "intent": "pause"
+  },
+  {
+    "text": "wait wait a minute",
+    "intent": "pause"
+  },
+  {
+    "text": "get to the preview and stop there until I reply",
+    "intent": "pause"
+  },
+  {
+    "text": "keep everything as is till i come back",
+    "intent": "pause"
+  },
+  {
+    "text": "save your spot and pause",
+    "intent": "pause"
+  },
+  {
+    "text": "the other one?",
+    "intent": "clarify"
+  },
+  {
+    "text": "monday i think",
+    "intent": "clarify"
+  },
+  {
+    "text": "same as before maybe",
+    "intent": "clarify"
+  },
+  {
+    "text": "wait which one",
+    "intent": "clarify"
+  },
+  {
+    "text": "that part on the side",
+    "intent": "clarify"
+  },
+  {
+    "text": "oh the short one",
+    "intent": "clarify"
+  },
+  {
+    "text": "too much?",
+    "intent": "clarify"
+  },
+  {
+    "text": "i think it was 6",
+    "intent": "clarify"
+  },
+  {
+    "text": "like with the photos",
+    "intent": "clarify"
+  },
+  {
+    "text": "new tab??",
+    "intent": "clarify"
+  },
+  {
+    "text": "something about spacing",
+    "intent": "clarify"
+  },
+  {
+    "text": "the name tho",
+    "intent": "clarify"
+  },
+  {
+    "text": "hmm maybe smaller",
+    "intent": "clarify"
+  },
+  {
+    "text": "is it the thing at the top",
+    "intent": "clarify"
+  },
+  {
+    "text": "weird, grey now",
+    "intent": "clarify"
+  },
+  {
+    "text": "actual size???",
+    "intent": "clarify"
+  },
+  {
+    "text": "probs paper size",
+    "intent": "clarify"
+  },
+  {
+    "text": "with those two as well?",
+    "intent": "clarify"
+  },
+  {
+    "text": "thats the old one i think",
+    "intent": "clarify"
+  },
+  {
+    "text": "oh without the background?",
+    "intent": "clarify"
+  },
+  {
+    "text": "it says pending",
+    "intent": "clarify"
+  },
+  {
+    "text": "green one",
+    "intent": "clarify"
+  },
+  {
+    "text": "it's under extras maybe",
+    "intent": "clarify"
+  },
+  {
+    "text": "that seems backwards?",
+    "intent": "clarify"
+  },
+  {
+    "text": "4th row",
+    "intent": "clarify"
+  },
+  {
+    "text": "do we need the other bits",
+    "intent": "clarify"
+  },
+  {
+    "text": "like last time but",
+    "intent": "clarify"
+  },
+  {
+    "text": "i thought 9?",
+    "intent": "clarify"
+  },
+  {
+    "text": "the current draft or",
+    "intent": "clarify"
+  },
+  {
+    "text": "so just the header?",
+    "intent": "clarify"
+  },
+  {
+    "text": "it might be the copied version",
+    "intent": "clarify"
+  },
+  {
+    "text": "extra line there",
+    "intent": "clarify"
+  },
+  {
+    "text": "date on the left",
+    "intent": "clarify"
+  },
+  {
+    "text": "maybe later?",
+    "intent": "clarify"
+  },
+  {
+    "text": "the one i mentioned yesterday",
+    "intent": "clarify"
+  },
+  {
+    "text": "plain text i guess",
+    "intent": "clarify"
+  },
+  {
+    "text": "i see two now",
+    "intent": "clarify"
+  },
+  {
+    "text": "blank one, right?",
+    "intent": "clarify"
+  },
+  {
+    "text": "this looks like the preview",
+    "intent": "clarify"
+  },
+  {
+    "text": "i was thinking vertical",
+    "intent": "clarify"
+  },
+  {
+    "text": "what if in the middle",
+    "intent": "clarify"
+  },
+  {
+    "text": "ah i meant about the thing",
+    "intent": "clarify"
+  },
+  {
+    "text": "actually the second page",
+    "intent": "clarify"
+  },
+  {
+    "text": "does the top one count",
+    "intent": "clarify"
+  },
+  {
+    "text": "ok close this task, we decided to keep what we have",
+    "intent": "stop"
+  }
+]

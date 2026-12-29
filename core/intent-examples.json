@@ -1,0 +1,1202 @@
+[
+  {
+    "text": "hi there",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "thanks that worked",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "what are you working on rn",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "what did i just ask for",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "are you still on that step",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "whats today's date",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "What is the capital of Portugal?",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "Which planet is nearest the sun?",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "How many days are in a week?",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "Is a tomato botanically a fruit?",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "whats the opposite of expand",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "Which month comes after July?",
+    "tier": "light",
+    "domain": "chat"
+  },
+  {
+    "text": "make the heading lowercase",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "change \"big\" to \"large\"",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "add a question mark to \"Are we there\"",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "shorten that to three words",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "fix the spelling of \"recieve\"",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "write \"see you later\" in Spanish",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "Put these in alphabetical order: green, blue, yellow",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "plural of cactus?",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "remove the emojis from that line",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "change the title to \"Field Notes\"",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "turn these words into a bullet list: red, teal, gold",
+    "tier": "light",
+    "domain": "writing"
+  },
+  {
+    "text": "What does len([]) return in Python?",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "change the indent to four spaces",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "rename the variable count to total in this line",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "How do I comment a line in Python?",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "show the command to print the Node version",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "wrap that code in triple backticks",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "What file extension does a Python script use?",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "convert this JSON string to a quoted JS string",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "show an empty array in JavaScript",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "replace the tab in this snippet with spaces",
+    "tier": "light",
+    "domain": "coding"
+  },
+  {
+    "text": "What is 7 times 6?",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "Convert 3 meters to centimeters",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "what's 15 percent of 200",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "Round 8.734 to one decimal place",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "which is bigger, 2/3 or 1/2?",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "How many minutes are in 2 hours?",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "add 13 and 28",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "What is the square root of 81?",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "Write 0.25 as a fraction",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "How many sides does a hexagon have?",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "Find the average of 2, 4 and 6",
+    "tier": "light",
+    "domain": "math"
+  },
+  {
+    "text": "which option was cheapest in your table?",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "sort these scores high to low: 3, 9, 5",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "label 4 as even or odd",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "which paragraph mentions tomatoes?",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "Tell me the first difference between cat and cot",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "is 2025 before 2027",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "From 12 and 18, pick the shorter one by number of letters when spelled out",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "What was the last item in your list?",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "which total is larger: $30 or $28?",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "count the headings above",
+    "tier": "light",
+    "domain": "analysis"
+  },
+  {
+    "text": "what does DOI mean",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "Who wrote Pride and Prejudice?",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "what is the ISO code for Japan?",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "What is the title shown on this page?",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "which year is at the top of the document?",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "What does UNESCO stand for?",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "Is Saturn farther from the Sun than Jupiter?",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "What country is Oslo in?",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "is there a link in that reply?",
+    "tier": "light",
+    "domain": "research"
+  },
+  {
+    "text": "open the project folder",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "save the draft as notes.txt",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "show me the files in this folder",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "Open Calculator",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "open example.org in the browser",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "what's the name of the current folder?",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "stop the command",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "read the first line of notes.txt",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "copy the heading from the preview",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "close the preview",
+    "tier": "light",
+    "domain": "tools"
+  },
+  {
+    "text": "Get the city from \"Office: Lyon, France\"",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "pull the numbers out of \"red 12 blue 4\"",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "return only the last sentence",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "give me the first word from \"faint yellow light\"",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "extract the date from \"Meeting on May 12\"",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "Read out the three column headings",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "list the names in the first paragraph",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "what is the price in \"Medium mug - $14\"?",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "extract the domain from example.com/about",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "only show the ISBN already in the text",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "which extension does notes.md have?",
+    "tier": "light",
+    "domain": "extraction"
+  },
+  {
+    "text": "Why does coffee taste different once it cools?",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "how do i teach my cat to use a scratching post",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "Explain why some countries use different outlets",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "What are some low-effort ways to practice French after work?",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "Help me describe the difference between a lease and a rental in plain English",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "why do leaves look brighter in the rain",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "How do I pick a good desk lamp for reading?",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "Can you explain what an index fund is using a grocery store example?",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "Suggest meals I can make with lentils and carrots",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "what should I ask when looking for a piano teacher",
+    "tier": "standard",
+    "domain": "chat"
+  },
+  {
+    "text": "Rewrite this event notice so it sounds welcoming",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "make this paragraph clearer but keep my tone",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "draft a brief email asking to reschedule a meeting",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "Give me a magazine headline and a subtitle for a piece about city trees",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "Write a short apology for missing a pickup time",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "Help turn my bullet notes into a one-page class outline",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "Write a few concise descriptions for these three candles",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "summarize this meeting transcript in eight bullets",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "give me a cleaner version aimed at beginners",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "make the workshop description fit in a small flyer",
+    "tier": "standard",
+    "domain": "writing"
+  },
+  {
+    "text": "Write a Python function that counts duplicate words",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "Add a loading indicator to this React button",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "explain how async await works in this example",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "Find why this Python loop skips every other item",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "Convert this basic JavaScript component to TypeScript",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "write a small Go script to read a CSV and count rows",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "show me a unit test for this date formatter",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "help me dynamically disable a submit button when a field is empty",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "Make this list of results sortable by title",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "refactor these duplicate branches into one function",
+    "tier": "standard",
+    "domain": "coding"
+  },
+  {
+    "text": "Explain why dividing by a fraction means multiplying by its reciprocal",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "Find the monthly payment for this toy loan using the given terms",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "Solve this system: 3x + 2y = 14, x - y = 3",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "find the volume of a cone with radius 5 and height 8",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "Create three practice questions on ratios with answers",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "Help me calculate the fuel savings from these two mileage figures",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "How many 24-cm shelves fit on a 210-cm wall after accounting for gaps?",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "Walk through the chain rule for sin(x squared)",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "Calculate the probability of rolling at least one six in three dice rolls",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "Find the break-even quantity using this fixed cost and price",
+    "tier": "standard",
+    "domain": "math"
+  },
+  {
+    "text": "Compare cast iron and stainless steel for everyday cooking",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Which of these train tickets fits my budget and departure time best?",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "compare the survey responses by age group",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Explain why the newer draft feels easier to scan",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Help me weigh the merits of shades versus curtains for a rental",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Interpret this chart of museum attendance and flag an outlier",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Compare three color schemes for an outdoor sign",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Summarize the differences between these two software plans",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Make a pros and cons list for starting a weekend craft class",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Help choose a venue based on these four requirements",
+    "tier": "standard",
+    "domain": "analysis"
+  },
+  {
+    "text": "Find a source for the date this public park opened",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "Look up the operating hours of the city library",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "give me a brief history of the shipping container",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "Find the official manual for adjusting this camera's timer",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "What are the main views in the current debate about four-day workweeks?",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "Summarize this public report on sidewalk accessibility",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "Find beginner-friendly sources on reading sheet music",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "Find a few recent examples of community solar projects",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "look up whether this file format supports transparency",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "Use the official docs to check this option name",
+    "tier": "standard",
+    "domain": "research"
+  },
+  {
+    "text": "Read outline.md and create a short summary in a new file",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "Open these two local spreadsheets in the default app",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "Run the existing test command and show why it failed",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "Load the public product page and extract the dimensions",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "Compare the contents of draft-a.txt and draft-b.txt",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "rename each image to match the corresponding line in labels.txt",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "Download the public project logo from the URL and save it as logo.png",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "Inspect the build output and open the generated report",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "review notes.md then save a checklist for the meeting",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "Take the names from this file and create a sorted CSV",
+    "tier": "standard",
+    "domain": "tools"
+  },
+  {
+    "text": "Pull action items, owners and due dates from this transcript",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "Extract the names and contact roles from this sample company directory",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "List the recipe ingredients grouped by cooking step",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "Convert these workshop schedules into a table",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "Pull out the questions that the report leaves unresolved",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "Extract all product names that mention an included adapter",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "From this long note, separate confirmed events from proposals",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "Make JSON records for each article with author, title, and year",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "Clean up repeated rows and preserve unique identifiers",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "give me the warranty conditions and any exclusions in this manual",
+    "tier": "standard",
+    "domain": "extraction"
+  },
+  {
+    "text": "Build me a six-month remote-study plan that adapts when work hours change without pushing deadlines onto the following weeks",
+    "tier": "deep",
+    "domain": "chat"
+  },
+  {
+    "text": "Work out a plan to run a volunteer repair cafe with two venues, rotating shifts, donated materials and unpredictable turnout",
+    "tier": "deep",
+    "domain": "chat"
+  },
+  {
+    "text": "Help me improve my speaking over ten weeks using recordings, targeted practice and checkpoints to diagnose what's holding me back",
+    "tier": "deep",
+    "domain": "chat"
+  },
+  {
+    "text": "Explain why experts disagree about the emergence of trust in large groups across game theory and political science",
+    "tier": "deep",
+    "domain": "chat"
+  },
+  {
+    "text": "Plan the move across two cities while keeping the studio open and adapting if either lease slips",
+    "tier": "deep",
+    "domain": "chat"
+  },
+  {
+    "text": "Build a practical family archive plan for fragile media, conflicting dates and multiple owners",
+    "tier": "deep",
+    "domain": "chat"
+  },
+  {
+    "text": "Trace how an early change in furniture ordering would affect the opening schedule, staging space and staffing for this fictional shop",
+    "tier": "deep",
+    "domain": "chat"
+  },
+  {
+    "text": "Design a routine to rotate club members through mentoring roles while accommodating unequal availability",
+    "tier": "deep",
+    "domain": "chat"
+  },
+  {
+    "text": "Rewrite a scattered twelve-page proposal into a coherent decision memo and reconcile conflicting promises throughout",
+    "tier": "deep",
+    "domain": "writing"
+  },
+  {
+    "text": "outline a novel where two unreliable narrators gradually reveal incompatible views of one event, with a reveal schedule",
+    "tier": "deep",
+    "domain": "writing"
+  },
+  {
+    "text": "Turn these conflicting meeting notes into a carefully sourced history that distinguishes evidence from inference",
+    "tier": "deep",
+    "domain": "writing"
+  },
+  {
+    "text": "create a multi-page tutorial that folds increasingly difficult examples around the same prototype",
+    "tier": "deep",
+    "domain": "writing"
+  },
+  {
+    "text": "Prepare a detailed grant proposal with a budget, measurable milestones and alternatives if volunteer recruitment falls short",
+    "tier": "deep",
+    "domain": "writing"
+  },
+  {
+    "text": "Edit a technical review for accuracy, explain material tradeoffs and preserve three differing opinions without false balance",
+    "tier": "deep",
+    "domain": "writing"
+  },
+  {
+    "text": "Write a complete design brief that reconciles the accessibility goals and space limits in the attached specs",
+    "tier": "deep",
+    "domain": "writing"
+  },
+  {
+    "text": "Turn a five-day set of fragmented interviews into a publishable account with an explicit fact-check trail",
+    "tier": "deep",
+    "domain": "writing"
+  },
+  {
+    "text": "Design a resumable backup pipeline that handles changing files, partial failures and limited disk space",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Find the race condition in this async upload flow and propose a deterministic regression test",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Design an offline database migration with rollback, concurrent edits and support for two old schemas",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Optimize this parser for million-line inputs without losing malformed records or line references",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Select an algorithm for planning restocks across shops with uncertain demand and delayed shipments",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Investigate a memory leak across these three services using traces, heap samples and a reproducible test",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Refactor this event-driven service to handle retries without running user-visible actions twice",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Design a merge strategy for two offline edits that refer to a simultaneously deleted record",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Implement a scheduler that respects priority, deadlines and multi-resource limits without starvation",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Model the state machine for pausing, resuming and cancelling concurrent tasks after a crash",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "redesign the query planner to avoid bad join choices when row estimates are correlated",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "trace this deadlock that only happens when two workers rotate the journal together",
+    "tier": "deep",
+    "domain": "coding"
+  },
+  {
+    "text": "Prove a condition under which a nonnegative martingale converges in L1",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Derive the expected maximum of correlated Gaussian variables and give a tractable approximation",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Explain exactly when a fixed-point iteration converges under a contraction and construct a counterexample when the assumptions fail",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Calculate a defensible bound for a rare-event estimate when samples are autocorrelated",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Given interval uncertainty in all costs, derive the worst-case regret for these three allocations",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Prove the path bound for a graph traversal algorithm under these edge constraints",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Determine whether this recurrence has a closed form and defend an approximation if it does not",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Derive a confidence interval for the difference between two paired estimates with missing observations",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Find all positive solutions of this nonlinear system and prove there are no others",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "compare two discretizations for an equation with a discontinuous forcing term and justify stability",
+    "tier": "deep",
+    "domain": "math"
+  },
+  {
+    "text": "Explain the conflicting growth estimates in these budgets and reconstruct the assumptions that cause the gap",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Evaluate a warehouse redesign under uncertainty in demand, lead times and peak electricity rates",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Analyze whether this observational dataset can identify a causal effect and propose a plausible falsification check",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Reconcile all figures across these quarterly statements, then test how sensitive the conclusion is to timing assumptions",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Design a multicriteria evaluation of transit routes with competing accessibility targets and missing ridership data",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Determine which parts of this scheduling forecast stay reliable under a branch closure or staff shortage",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Audit the survey for selection effects, imputation problems and response changes over time",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Track how three pricing options change inventory and cashflow in a toy model with variable repurchase rates",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Compare migration strategies where either server can fail mid-transfer and some records have missing IDs",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Infer where the measurement pipeline could bias this study using the supplied raw data and protocol",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Reconcile the three project leads' estimates when dependencies matter more than their individual delivery dates",
+    "tier": "deep",
+    "domain": "analysis"
+  },
+  {
+    "text": "Synthesize the physical explanations for different results across these studies of heat recovery systems",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Review the evidence on school start times and separate observational claims from controlled evidence",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Compare findings across primary studies where outcome definitions differ, and identify which claims can be combined",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Research the tradeoffs of several public flood mitigation designs and justify how local terrain changes the choice",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Read the major version notes and primary docs for this runtime, then make a migration risk plan with evidence",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Trace the provenance of this architectural attribution through public archives and explain conflicting dates",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Develop a documented search strategy for material comparisons and show how study exclusions change the result",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Find independent evidence for each threshold in these reports and map what remains unsupported",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Compare methods used in three population estimates and identify confounders that change their agreement",
+    "tier": "deep",
+    "domain": "research"
+  },
+  {
+    "text": "Inspect these local logs and source files to trace why interrupted exports replay old rows after restart",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Map the ways data travels across this workspace and run focused tests to validate one hypothesis at a time",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Use these three exported datasets to build a reproducible analysis with a discrepancy report and test cases",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Check the directory contents, infer incomplete conversions and propose a recovery workflow that keeps original versions",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Run a performance experiment that isolates cold startup, caching and concurrency on a local service",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Read the project, locate the flaky test, devise a dependable reproducer and verify the fix across repeats",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Inspect the existing workflow and build a restart-safe local import that tracks completed batches",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Combine these multiple snapshots while handling inconsistent IDs and keeping a trace of every change",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Use the logs and test fixtures to make a dependency-aware repair plan, then validate individual changes",
+    "tier": "deep",
+    "domain": "tools"
+  },
+  {
+    "text": "Extract dated obligations from these interwoven sample documents, resolve references and track exceptions by scenario",
+    "tier": "deep",
+    "domain": "extraction"
+  },
+  {
+    "text": "Reconcile year labels across scanned sample tables, preserve uncertainty from unreadable cells and produce traceable records",
+    "tier": "deep",
+    "domain": "extraction"
+  },
+  {
+    "text": "Build a provenance-aware index of notes with shifting terminology and similar participant names",
+    "tier": "deep",
+    "domain": "extraction"
+  },
+  {
+    "text": "Extract operational dependencies from competing drafts and annotate where a later draft replaces an earlier rule",
+    "tier": "deep",
+    "domain": "extraction"
+  },
+  {
+    "text": "Read all six reports, reconstruct the definitions underpinning their measures and create a consistent dataset",
+    "tier": "deep",
+    "domain": "extraction"
+  },
+  {
+    "text": "Map inconsistent part identifiers to canonical records while preserving original values and flagging genuinely ambiguous matches",
+    "tier": "deep",
+    "domain": "extraction"
+  },
+  {
+    "text": "Reconstruct a timeline from contradictory files using source reliability and explicitly represent ties",
+    "tier": "deep",
+    "domain": "extraction"
+  },
+  {
+    "text": "Extract assumptions behind each formula from several inconsistent spreadsheets and track variants for future audits",
+    "tier": "deep",
+    "domain": "extraction"
+  },
+  {
+    "text": "Turn mixed-unit engineering tables into records, preserving tolerances, footnote exceptions and original sources",
+    "tier": "deep",
+    "domain": "extraction"
+  }
+]

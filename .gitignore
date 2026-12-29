@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+*.log
+.env*
+.test-artifacts/
+.DS_Store
+*.tmp
+*.local
+coverage/
+.artifacts/
+.token-savior-cache.json
